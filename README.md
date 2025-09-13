@@ -106,3 +106,4 @@ Para executar localmente sem Docker:
 dotnet restore
 dotnet run
 ```
+# searSharkNotInJS
